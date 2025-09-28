@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<!-- Sample structure for modified_sms_v2.xml -->
+<smses count="3" backup_set="1" backup_date="1623456789000">
+  
+  <sms protocol="0" 
+       address="+1234567890" 
+       date="1623456789000" 
+       type="1" 
+       subject="null" 
+       body="You have received $50.00 from John. Your balance is $150.00" 
+       toa="null" 
+       sc_toa="null" 
+       service_center="null" 
+       read="1" 
+       status="-1" 
+       locked="0" 
+       date_sent="0" 
+       readable_date="Jun 11, 2021 3:33:09 PM" 
+       contact_name="MoMo Service" />
+       
+  <sms protocol="0" 
+       address="+0987654321" 
+       date="1623456890000" 
+       type="2" 
+       subject="null" 
+       body="Payment of $25.00 sent to Jane. Your balance is $125.00" 
+       toa="null" 
+       sc_toa="null" 
+       service_center="null" 
+       read="1" 
+       status="-1" 
+       locked="0" 
+       date_sent="0" 
+       readable_date="Jun 11, 2021 3:34:50 PM" 
+       contact_name="MoMo Service" />
+       
+  <sms protocol="0" 
+       address="+1122334455" 
+       date="1623456999000" 
+       type="1" 
+       subject="null" 
+       body="Transaction failed. Insufficient balance for $75.00 transfer." 
+       toa="null" 
+       sc_toa="null" 
+       service_center="null" 
+       read="0" 
+       status="-1" 
+       locked="0" 
+       date_sent="0" 
+       readable_date="Jun 11, 2021 3:36:39 PM" 
+       contact_name="MoMo Service" />
+       
+</smses>
